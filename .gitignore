@@ -1,0 +1,11 @@
+data/*
+tests/*
+models/*
+benchmarks/models/*
+*.o
+my_torch_analyzer
+my_torch_generator
+my_torch_benchmark
+my_torch_tuner
+/*.nn
+!/my_torch_network*.nn
